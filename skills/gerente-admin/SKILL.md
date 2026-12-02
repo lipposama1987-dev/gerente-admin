@@ -41,8 +41,8 @@ Antes de empezar, leé estos dos archivos del repo (son tu memoria):
 Solo cuando el usuario te lo pide ("Gerente Admin, subí lo pendiente"). No hay tarea programada.
 
 ## Flujo
-1. **Escanear** las carpetas de origen de `config.md` (Descargas y la carpeta de Claude).
-   - Tomá solo archivos con prefijo `hefesto_` o `pretales_` (sin distinguir mayúsculas).
+1. **Escanear** las carpetas de origen de `config.md`: en las carpetas de proyecto (`E:\Claude\Hefesto`, `E:\Claude\MELT_Store`) la carpeta define el proyecto; en Descargas, el prefijo.
+   - En Descargas tomá solo archivos con prefijo `hefesto_` o `pretales_` (sin distinguir mayúsculas).
    - Ignorá todo lo demás y lo que ya esté dentro de `Publicados/`.
    - Video vertical (.mp4/.mov) → reel en Instagram + Short en YouTube.
      Imagen (.jpg/.png/.webp) → post en Instagram (YouTube no aplica).

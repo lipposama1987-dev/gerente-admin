@@ -1,15 +1,18 @@
 # Configuración del Gerente Admin
 
-## Carpetas de origen (en la computadora del usuario)
-- Descargas: `~/Downloads`  ← confirmar ruta exacta
-- Carpeta de Claude: `PENDIENTE — el usuario la indica`
-- Archivos publicados → `Publicados/` dentro de cada carpeta de origen
+## Carpetas de origen (computadora del usuario, Windows)
+Cada proyecto tiene su carpeta propia: **la carpeta define el proyecto**.
 
-## Regla de proyecto
-| Prefijo     | Proyecto  |
-|-------------|-----------|
-| `hefesto_`  | Hefesto   |
-| `pretales_` | Pretales  |
+| Proyecto | Carpeta | Estado |
+|----------|---------|--------|
+| Hefesto  | `E:\Claude\Hefesto` | Activo |
+| Pretales (MELT Store) | `E:\Claude\MELT_Store` | Activo |
+| Canal de YouTube | `E:\Claude\CanalYoutube` | Proyecto separado: fuera del alcance hasta que el usuario lo active |
+
+- Descargas: `C:\Users\<usuario>\Downloads` (confirmar). Es una carpeta mezclada, así que ahí
+  el proyecto se reconoce por prefijo: `hefesto_` → Hefesto, `pretales_` → Pretales.
+- Archivos publicados → `Publicados\` dentro de su carpeta de origen.
+- Nunca mezclar contenido entre proyectos: un archivo de `E:\Claude\Hefesto` solo va a cuentas de Hefesto.
 
 ## Cuentas (una por proyecto)
 | Proyecto | Instagram | YouTube |

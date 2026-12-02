@@ -1,0 +1,11 @@
+# Gerente Admin
+
+Agente que sube reels, videos e imágenes de **Hefesto** y **Pretales** a Instagram y YouTube Shorts
+desde Descargas y la carpeta de Claude, usando el Chrome del usuario.
+
+- `skills/gerente-admin/SKILL.md` — instrucciones del agente
+- `memoria/config.md` — carpetas, cuentas y reglas
+- `memoria/permisos-aprendidos.md` — lo que ya está autorizado
+- `memoria/registro.md` — historial de publicaciones
+
+Uso: "Gerente Admin, subí lo pendiente".

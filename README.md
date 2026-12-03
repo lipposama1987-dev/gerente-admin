@@ -8,4 +8,5 @@ desde Descargas y la carpeta de Claude, usando el Chrome del usuario.
 - `memoria/permisos-aprendidos.md` — lo que ya está autorizado
 - `memoria/registro.md` — historial de publicaciones
 
-Uso: "Gerente Admin, subí lo pendiente".
+Corre todos los días a las 7:46 en la compu del usuario, o a pedido: "Gerente Admin, ¿qué toca hoy?".
+- `memoria/inventario.md` — piezas y estado de publicación

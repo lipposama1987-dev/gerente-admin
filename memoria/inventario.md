@@ -1,0 +1,54 @@
+# Inventario de piezas (relevado 2026-12-02)
+
+Cada subcarpeta = una publicación. Marcá `ya publicado` / `pendiente` / `descartar`.
+Mientras una pieza no esté marcada, el Gerente NO la publica.
+
+## Hefesto (@hefesto.tecno)
+| # | Pieza | Tipo | Texto | Observación | Estado |
+|---|-------|------|-------|-------------|--------|
+| H1 | Carrusel#1 (wifi) | Carrusel 8 | No | — | ? |
+| H2 | Carrusel#2 (servicios) | Carrusel 7 | No | Tiene `orden_instagram/` | ? |
+| H3 | Carrusel#3 (checklist) | Carrusel 8 | No | — | ? |
+| H4 | Carrucel#4 | Carrusel 8 | No | — | ? |
+| H5 | carrusel_arreglar-o-comprar | Carrusel 7 | Sí | — | ? |
+| H6 | carrusel-se-rompio-el-disco | Carrusel 7 | Sí | — | ? |
+| H7 | carrusel-virus-estafas-phishing | Carrusel 7 | Sí | — | ? |
+| H8 | carrusel-ciberataques-pymes | Carrusel 7 | Sí | — | ? |
+| H9 | carrusel-router-seguro | Carrusel 7 | Sí | Duplicado idéntico de "Carrusel router seguro" | ? |
+| H10 | Reel QR trucho | Reel | Sí | Con portada | ? |
+| H11 | Reel Windows 26H2 | Reel + 2 stories | Sí | 3 versiones del video: ¿cuál es la final? | ? |
+| H12 | Reel Visita sin cargo | Reel | No | `final` vs `recortado` | ? |
+| H13 | Parches de seguridad | Reel 30 s | No | Usar `reel_hefesto_patch_tuesday_30s.mp4` | ? |
+| H14 | Story caja de preguntas | Story | Guía | — | ? |
+| H15 | hefesto_reel_backup_claves_v4.mp4 | Reel suelto | No | — | ? |
+| H16 | hefesto_reel_camara_ciega_v3.mp4 | Reel suelto | No | — | ? |
+| H17 | windows_post.png | Post suelto | No | — | ? |
+
+## Pretales / MELT Store (@meltstore2025)
+| # | Pieza | Tipo | Texto | Observación | Estado |
+|---|-------|------|-------|-------------|--------|
+| P1 | carrusel1# | Carrusel 6 | No | — | ? |
+| P2 | Carrusel2# | Carrusel 6 | No | — | ? |
+| P3 | carrusel3# | Carrusel 6 | No | — | ? |
+| P4 | Carrusel4# | Carrusel 6 | No | Cada imagen duplicada (`_1`) | ? |
+| P5 | Carrusel_Rigo_2026-11-07 | Carrusel 5 | No | — | ? |
+| P6 | CarruselCA_1_producto | Carrusel 6 | Sí | — | ? |
+| P7 | Stories_encuesta_colores | 4 stories | Guía | story2 duplicada (rigo/ringo) | ? |
+| P8 | reel_pov_paseo_9x16.mp4 | Reel | Sí | — | ? |
+| P9 | reel_uso_real_9x16.mp4 | Reel | textos_publicaciones_3_y_4 | — | ? |
+| P10 | reel_anatomia_arnes_9x16.mp4 | Reel | textos_publicaciones | — | ? |
+| P11 | MELT_anuncio_arnes_9x16.mp4 | Reel | No | — | ? |
+| P12 | anuncio-arnes-2en1(-musica).mp4 | Reel | No | 2 versiones | ? |
+| P13 | post1_feed_anatomia_arnes.jpg | Post | textos_publicaciones | — | ? |
+| P14 | post3_feed_detalles_reforzados.jpg | Post | textos_publicaciones_3_y_4 | — | ? |
+
+## Canal de YouTube (@IAenTuPyme)
+| # | Pieza | Tipo | Texto | Observación | Estado |
+|---|-------|------|-------|-------------|--------|
+| Y1 | Video 1 — 5 tareas IA | Video largo | textos-subida.md | Miniatura + subtítulos | ? |
+| Y2 | video-02 — correos/WhatsApp IA | Video largo | textos-subida.md | Miniatura + subtítulos | ? |
+| Y3 | short1-prompt-1-hora | Short | shorts/textos-subida.md | — | ? |
+| Y4 | short2-ia-gratis-contratos | Short | idem | Hay dos "short2" | ? |
+| Y5 | short2-nunca-firmes-contrato | Short | idem | Hay dos "short2" | ? |
+| Y6 | short3-cliente-enfadado | Short | idem | — | ? |
+| Y7 | short4-respuestas-rapidas-whatsapp | Short | idem | — | ? |

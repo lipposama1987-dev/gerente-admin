@@ -1,4 +1,4 @@
-# Inventario de piezas (relevado 2026-12-02)
+# Inventario de piezas (relevado 2026-12-02, cruzado con los planes de cada proyecto)
 
 Cada subcarpeta = una publicación. Marcá `ya publicado` / `pendiente` / `descartar`.
 Mientras una pieza no esté marcada, el Gerente NO la publica.
@@ -6,23 +6,23 @@ Mientras una pieza no esté marcada, el Gerente NO la publica.
 ## Hefesto (@hefesto.tecno)
 | # | Pieza | Tipo | Texto | Observación | Estado |
 |---|-------|------|-------|-------------|--------|
-| H1 | Carrusel#1 (wifi) | Carrusel 8 | No | — | ? |
-| H2 | Carrusel#2 (servicios) | Carrusel 7 | No | Tiene `orden_instagram/` | ? |
-| H3 | Carrusel#3 (checklist) | Carrusel 8 | No | — | ? |
-| H4 | Carrucel#4 | Carrusel 8 | No | — | ? |
-| H5 | carrusel_arreglar-o-comprar | Carrusel 7 | Sí | — | ? |
-| H6 | carrusel-se-rompio-el-disco | Carrusel 7 | Sí | — | ? |
-| H7 | carrusel-virus-estafas-phishing | Carrusel 7 | Sí | — | ? |
-| H8 | carrusel-ciberataques-pymes | Carrusel 7 | Sí | — | ? |
-| H9 | carrusel-router-seguro | Carrusel 7 | Sí | Duplicado idéntico de "Carrusel router seguro" | ? |
-| H10 | Reel QR trucho | Reel | Sí | Con portada | ? |
-| H11 | Reel Windows 26H2 | Reel + 2 stories | Sí | 3 versiones del video: ¿cuál es la final? | ? |
-| H12 | Reel Visita sin cargo | Reel | No | `final` vs `recortado` | ? |
-| H13 | Parches de seguridad | Reel 30 s | No | Usar `reel_hefesto_patch_tuesday_30s.mp4` | ? |
-| H14 | Story caja de preguntas | Story | Guía | — | ? |
-| H15 | hefesto_reel_backup_claves_v4.mp4 | Reel suelto | No | — | ? |
-| H16 | hefesto_reel_camara_ciega_v3.mp4 | Reel suelto | No | — | ? |
-| H17 | windows_post.png | Post suelto | No | — | ? |
+| H1 | Carrusel#1 (wifi) | Carrusel 8 | No | — | ya publicado (24/10, doc) |
+| H2 | Carrusel#2 (servicios) | Carrusel 7 | No | Tiene `orden_instagram/` | ya publicado (24/10, doc) |
+| H3 | Carrusel#3 (checklist) | Carrusel 8 | No | — | ya publicado (24/10, doc) |
+| H4 | Carrucel#4 | Carrusel 8 | No | — | ? confirmar |
+| H5 | carrusel_arreglar-o-comprar | Carrusel 7 | Sí | — | ya publicado (07/11) |
+| H6 | carrusel-se-rompio-el-disco | Carrusel 7 | Sí | — | ya publicado (07/11) |
+| H7 | carrusel-virus-estafas-phishing | Carrusel 7 | Sí | — | ya publicado (14/11) |
+| H8 | carrusel-ciberataques-pymes | Carrusel 7 | Sí | — | ya publicado (17/11) |
+| H9 | carrusel-router-seguro | Carrusel 7 | Sí | Duplicado idéntico de "Carrusel router seguro" | ya publicado (01/12) |
+| H10 | Reel QR trucho | Reel | Sí | Con portada | ya publicado (27/11) |
+| H11 | Reel Windows 26H2 | Reel + 2 stories | Sí | 3 versiones del video: ¿cuál es la final? | ya publicado (24/11); stories: tuyo, celular |
+| H12 | Reel Visita sin cargo | Reel | No | `final` vs `recortado` | ya publicado (01/12) |
+| H13 | Parches de seguridad | Reel 30 s | No | Usar `reel_hefesto_patch_tuesday_30s.mp4` | ya publicado (17/11) |
+| H14 | Story caja de preguntas | Story | Guía | — | tuyo (story, celular) |
+| H15 | hefesto_reel_backup_claves_v4.mp4 | Reel suelto | No | — | probable publicado (04/11 backup) — confirmar |
+| H16 | hefesto_reel_camara_ciega_v3.mp4 | Reel suelto | No | — | ya publicado (10/11) |
+| H17 | windows_post.png | Post suelto | No | — | probable publicado (24/10 meme) — confirmar |
 
 ## Pretales / MELT Store (@meltstore2025)
 | # | Pieza | Tipo | Texto | Observación | Estado |
@@ -45,10 +45,10 @@ Mientras una pieza no esté marcada, el Gerente NO la publica.
 ## Canal de YouTube (@IAenTuPyme)
 | # | Pieza | Tipo | Texto | Observación | Estado |
 |---|-------|------|-------|-------------|--------|
-| Y1 | Video 1 — 5 tareas IA | Video largo | textos-subida.md | Miniatura + subtítulos | ? |
-| Y2 | video-02 — correos/WhatsApp IA | Video largo | textos-subida.md | Miniatura + subtítulos | ? |
-| Y3 | short1-prompt-1-hora | Short | shorts/textos-subida.md | — | ? |
-| Y4 | short2-ia-gratis-contratos | Short | idem | Hay dos "short2" | ? |
-| Y5 | short2-nunca-firmes-contrato | Short | idem | Hay dos "short2" | ? |
-| Y6 | short3-cliente-enfadado | Short | idem | — | ? |
-| Y7 | short4-respuestas-rapidas-whatsapp | Short | idem | — | ? |
+| Y1 | Video 1 — 5 tareas IA | Video largo | textos-subida.md | Miniatura + subtítulos | ya publicado (programado 03/12) |
+| Y2 | video-02 — correos/WhatsApp IA | Video largo | textos-subida.md | Miniatura + subtítulos | ya publicado (programado 10/12) |
+| Y3 | short1-prompt-1-hora | Short | shorts/textos-subida.md | — | pendiente — sale 05/12 |
+| Y4 | short2-ia-gratis-contratos | Short | idem | Hay dos "short2" | pendiente — 08/12, elegir versión |
+| Y5 | short2-nunca-firmes-contrato | Short | idem | Hay dos "short2" | pendiente — 08/12, elegir versión |
+| Y6 | short3-cliente-enfadado | Short | idem | — | pendiente — sale 12/12 |
+| Y7 | short4-respuestas-rapidas-whatsapp | Short | idem | — | pendiente — sale 15/12 |

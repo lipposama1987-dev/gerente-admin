@@ -1,0 +1,42 @@
+# Tareas — Hefesto (@hefesto.tecno · Instagram)
+
+> Fuente: doc "Hefesto – Sistema de contenido Instagram (6 agentes)", actualizado al 01/12.
+> El Gerente Admin lee este archivo cada día a las 7:46 y ejecuta lo que toca hoy.
+> Estado: `pendiente` · `hecho AAAA-MM-DD` · `bloqueado: motivo` · `tuyo` (lo hacés vos)
+> Las Stories con stickers (encuesta, preguntas, enlace) se suben desde el celular: Instagram web no las permite → siempre `tuyo`.
+
+## Reglas del plan (no negociables)
+- Objetivo: consultas por WhatsApp de pymes (11 4440-8384). Palabras clave: VISITA, PRESUPUESTO, CÁMARAS.
+- Ritmo: 2 Reels + 1 carrusel por semana, más Stories. Máximo 1 publicación de feed por día.
+- Jesus a cámara al menos 3 s; avatar como mucho en 1 de cada 4 piezas (con etiqueta de IA).
+- Cierre: "Diagnóstico sin cargo · Visita en CABA · WhatsApp 11 4440-8384". Nombrar Caballito.
+- Portada con el síntoma de la gente, no el nombre técnico. Máx. 5 hashtags. Ubicación: Caballito.
+- No repetir temas ya publicados (ver doc).
+
+## Semana 30/11 – 06/12
+| Fecha | Hora | Formato | Tarea | Cómo | Estado |
+|-------|------|---------|-------|------|--------|
+| Mar 01/12 | 12:30 | Reel | Visita técnica sin cargo | — | hecho 2026-12-01 |
+| Mié 02/12 | 12:00 | Story | Caja de preguntas (`Story caja de preguntas/`) | Celular | tuyo |
+| Jue 03/12 | 08:30 | Carrusel 9 slides | "7 cosas que tiene que decir un presupuesto de cámaras" (guion en el doc, Pieza 2) | carousel-writer + canva | bloqueado: confirmar si revisás presupuestos ajenos sin cargo |
+| Vie 04/12 | 19:00 | Reel | Antes y después de un trabajo real de la semana (Jesus a cámara) | Vos grabás; reel-completo edita | pendiente: necesita tu video |
+| Sáb 05/12 | 11:00 | Stories | Respuestas a la caja de preguntas + video de trabajo real | Celular | tuyo |
+| Dom 06/12 | 20:00 | — | Revisión de números (planilla Agente 6) | Gerente | pendiente |
+
+## Semana tipo (desde el 07/12)
+| Día | Hora | Formato | Qué |
+|-----|------|---------|-----|
+| Lunes | 08:17 | — | Ideas de la semana (rutina existente) → el Gerente elige 3 del banco |
+| Martes | 12:30 | Reel | Tip útil o alerta de estafa (avatar máx. 1 de 4) |
+| Jueves | 08:30 | Carrusel | Pieza "buscable" (cámaras, red, PC) |
+| Viernes | 19:00 | Reel | Caso real con Jesus a cámara |
+| Mié / Sáb | 12:00 / 11:00 | Stories | Tuyo, desde el celular |
+| Domingo | 20:00 | — | Revisión de números |
+
+## Banco de ideas (en orden)
+1. Reel avatar: descargas falsas de GTA 6 que roban contraseñas
+2. Carrusel: chequeo después de comprar online (compras de fin de año)
+3. Reel avatar: carteles falsos de Windows con teléfono de "soporte"
+4. Reel: las claves de fábrica de tu cámara
+5. Carrusel: red de invitados para separar clientes de tu negocio
+6. Suba de precios de RAM y SSD

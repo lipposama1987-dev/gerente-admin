@@ -7,18 +7,21 @@ Cada proyecto tiene su carpeta propia: **la carpeta define el proyecto**.
 |----------|---------|--------|
 | Hefesto  | `E:\Claude\Hefesto` | Activo |
 | Pretales (MELT Store) | `E:\Claude\MELT_Store` | Activo |
-| Canal de YouTube | `E:\Claude\CanalYoutube` | Proyecto separado: fuera del alcance hasta que el usuario lo active |
+| Canal de YouTube | `E:\Claude\CanalYoutube` | Activo |
 
 - Descargas: `C:\Users\<usuario>\Downloads` (confirmar). Es una carpeta mezclada, así que ahí
   el proyecto se reconoce por prefijo: `hefesto_` → Hefesto, `pretales_` → Pretales.
 - Archivos publicados → `Publicados\` dentro de su carpeta de origen.
 - Nunca mezclar contenido entre proyectos: un archivo de `E:\Claude\Hefesto` solo va a cuentas de Hefesto.
 
-## Cuentas (una por proyecto)
+## Cuentas
 | Proyecto | Instagram | YouTube |
 |----------|-----------|---------|
-| Hefesto  | PENDIENTE | PENDIENTE |
-| Pretales | PENDIENTE | PENDIENTE |
+| Hefesto  | @hefesto.tecno | — (no tiene) |
+| Pretales (MELT Store) | @meltstore2025 | — (no tiene) |
+| Canal de YouTube | — | @IAenTuPyme |
+
+Regla: Hefesto y Pretales publican solo en Instagram. El Canal de YouTube publica solo en YouTube.
 
 ## Publicación
 - Redes: Instagram (reels e imágenes) y YouTube Shorts (solo video)

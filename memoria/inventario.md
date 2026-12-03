@@ -45,10 +45,16 @@ Mientras una pieza no esté marcada, el Gerente NO la publica.
 ## Canal de YouTube (@IAenTuPyme)
 | # | Pieza | Tipo | Texto | Observación | Estado |
 |---|-------|------|-------|-------------|--------|
-| Y1 | Video 1 — 5 tareas IA | Video largo | textos-subida.md | Miniatura + subtítulos | ya publicado (programado 03/12) |
+| Y1 | Video 1 — 5 tareas IA | Video largo | textos-subida.md | Miniatura + subtítulos. SRT validado 03/12 (100 bloques, cierra 5:35) | ya publicado (programado 03/12); SRT: pendiente — lote 03/12, antes de 13:00 |
 | Y2 | video-02 — correos/WhatsApp IA | Video largo | textos-subida.md | Miniatura + subtítulos | ya publicado (programado 10/12) |
-| Y3 | short1-prompt-1-hora | Short | shorts/textos-subida.md | — | pendiente — sale 05/12 |
-| Y4 | short2-ia-gratis-contratos | Short | idem | Hay dos "short2" | pendiente — 08/12, elegir versión |
+| Y3 | short1-prompt-1-hora | Short | shorts/textos-subida.md | Validado 03/12: 1080×1920, 32 s, 6,8 MB | pendiente — sale 05/12 |
+| Y4 | short2-ia-gratis-contratos | Short | idem | Hay dos "short2"; textos-subida.md solo documenta "nunca-firmes" | pendiente — 08/12, elegir versión |
 | Y5 | short2-nunca-firmes-contrato | Short | idem | Hay dos "short2" | pendiente — 08/12, elegir versión |
 | Y6 | short3-cliente-enfadado | Short | idem | — | pendiente — sale 12/12 |
 | Y7 | short4-respuestas-rapidas-whatsapp | Short | idem | — | pendiente — sale 15/12 |
+| Y8 | 2026-12-03_post-linkedin-video1 | Post LinkedIn + grupos FB | caption.txt | Estreno video 1 | tuyo (lo publicás vos, 03/12 13:00) |
+
+## Lote listo — 2026-12-03 (esperando el "sí")
+| Pieza | Proyecto | Cuenta | Tipo | Texto | Problemas |
+|-------|----------|--------|------|-------|-----------|
+| video1-subtitulos-es.srt → Video 1 | Canal | YouTube @IAenTuPyme | Subtítulos (Español) | — | Debe subirse antes de 13:00 BA; ninguno |

@@ -15,8 +15,8 @@
 | Fecha | Hora | Tarea | Cómo | Estado |
 |-------|------|-------|------|--------|
 | Jue 03/12 | 13:00 | Estreno video 1 (ya programado) | — | hecho (programado) |
-| Jue 03/12 | antes 13:00 | Subir subtítulos SRT del video 1 (`Video 1/video1-subtitulos-es.srt`) | Gerente en YouTube Studio | pendiente |
-| Jue 03/12 | 13:00 | Post en LinkedIn y 2–3 grupos de Facebook; responder comentarios 2 h | Gerente redacta, vos publicás | tuyo |
+| Jue 03/12 | antes 13:00 | Subir subtítulos SRT del video 1 (`Video 1/video1-subtitulos-es.srt`) | Gerente en YouTube Studio | pendiente: SRT validado 2026-12-03 (100 bloques), en el lote esperando tu sí |
+| Jue 03/12 | 13:00 | Post en LinkedIn y 2–3 grupos de Facebook; responder comentarios 2 h | Gerente redacta, vos publicás | tuyo (texto listo 2026-12-03 en `2026-12-03_post-linkedin-video1/`) |
 | Vie 04/12 | — | Compartir el video por WhatsApp a contactos uno por uno | — | tuyo |
 | Sáb 05/12 | 13:00 | Short 1 "El prompt que me ahorra 1 hora al día" (`shorts/short1-prompt-1-hora.mp4`) | Publicar | pendiente |
 | Lun 07/12 | 10:00 | Guion final del video 3 (presupuestos y facturas) | youchanel:guion | pendiente |

@@ -61,7 +61,9 @@ Antes de empezar, leé tu memoria en este repo:
 2. **Versión final:** usá el archivo con `final` en el nombre; si no hay, la versión más alta
    (`v4` > `v3`). Si sigue ambiguo (ej.: normal vs `liviano`), preguntá en el lote.
 3. **Solo publicás** piezas marcadas `pendiente` en `inventario.md` o creadas por vos hoy.
-   Nunca algo marcado `ya publicado`, `descartar` o sin marcar.
+   Nunca algo marcado `ya publicado`, `descartar`, `tuyo` o sin marcar.
+   Si la pieza tiene fecha en `TAREAS.md` o en el inventario, entra al lote solo ese día.
+   Stories con stickers: Instagram web no las publica → van a "Necesito de vos" (celular).
 4. **Cuenta según proyecto:** Hefesto → Instagram @hefesto.tecno; Pretales → Instagram
    @meltstore2025; Canal → YouTube @IAenTuPyme. Nunca cruzar proyectos.
 5. **Validar:** formato (9:16 para reels y Shorts; Shorts ≤ 3 min), peso, texto presente.

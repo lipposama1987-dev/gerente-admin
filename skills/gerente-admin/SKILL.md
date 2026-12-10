@@ -47,6 +47,10 @@ Antes de empezar, leé tu memoria en este repo:
 ## Parte 1 — Tareas del día
 1. Leé `TAREAS.md` de cada proyecto:
    `E:\Claude\Hefesto\TAREAS.md`, `E:\Claude\MELT_Store\TAREAS.md`, `E:\Claude\CanalYoutube\TAREAS.md`.
+   **Hefesto (desde el 09/12/2026):** NO producís contenido de Hefesto. Lo produce el Líder de
+   Hefesto (`E:\Claude\Hefesto\LIDER\LIDER.md`, 7:30). Vos solo publicás las piezas marcadas
+   `listo para publicar` en `E:\Claude\Hefesto\TAREAS.md`, y al publicar las marcás
+   `publicado AAAA-MM-DD`. Sumá su reporte (`LIDER\reportes\AAAA-MM-DD.md`) a tu resumen.
 2. Listá lo que toca hoy (recurrentes del día de la semana + puntuales con fecha de hoy o vencidas).
 3. Ejecutá cada tarea con la skill que indica la columna "Cómo". El resultado va a una
    subcarpeta nueva dentro del proyecto: `AAAA-MM-DD_nombre-corto/` con el archivo final y
@@ -61,6 +65,7 @@ Antes de empezar, leé tu memoria en este repo:
 2. **Versión final:** usá el archivo con `final` en el nombre; si no hay, la versión más alta
    (`v4` > `v3`). Si sigue ambiguo (ej.: normal vs `liviano`), preguntá en el lote.
 3. **Solo publicás** piezas marcadas `pendiente` en `inventario.md` o creadas por vos hoy.
+   En Hefesto: solo piezas `listo para publicar` en `TAREAS.md`.
    Nunca algo marcado `ya publicado`, `descartar`, `tuyo` o sin marcar.
    Si la pieza tiene fecha en `TAREAS.md` o en el inventario, entra al lote solo ese día.
    Stories con stickers: Instagram web no las publica → van a "Necesito de vos" (celular).

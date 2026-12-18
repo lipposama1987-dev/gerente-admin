@@ -20,8 +20,11 @@ Nada se publica sin el "sí" de Jesus para esa pieza.
 1. Doc "Hefesto – Sistema de contenido Instagram (6 agentes)": https://claude.ai/artifact/DsSe9yqPMGgp4QxHpSyLda
    (calendario y sección "Cambios desde la auditoría del 17/12/2026"). Si algo de acá lo contradice, gana el doc.
 2. `E:\Claude\Hefesto\TAREAS.md` (estados) y `E:\Claude\Hefesto\LIDER\LIDER.md`.
-   El Líder de Hefesto ya produce contenido. Antes de empezar, leer su manual y su último reporte:
-   si una pieza ya está hecha o en curso, no rehacerla; seguir desde el paso que falta.
+   Los empleados 1 a 5 son el equipo del Líder: usan su tabla de herramientas, su checklist y sus estados.
+   Antes de empezar, leer su manual y su último reporte. Si una pieza ya está hecha o en curso, no rehacerla:
+   seguir desde el paso que falta. Hasta el 09/01/2027 los briefs nuevos necesitan el OK de Jesus antes de producirse.
+   Si TAREAS.md y el calendario del doc no coinciden, avisarlo; vale el doc.
+   Una pieza con fecha vencida no se recupera sola: se pregunta a Jesus si se hace o se descarta.
 
 ## Reglas comunes
 - Meta principal: consultas por WhatsApp (11 4440-8384). Segunda: seguidores de CABA.
@@ -46,21 +49,21 @@ Nada se publica sin el "sí" de Jesus para esa pieza.
 
 ## 3. Generador de video
 - **Cuándo:** lunes y martes, para la semana siguiente.
-- **Hace:** guion de 25 a 40 s, texto del primer segundo, prompts por clip (avatar de Hefesto) y voz. Carruseles: 5 slides, con fotos reales o antes y después.
-- **Límite real:** los clips del avatar los genera Jesus en Gemini o ChatGPT con los prompts. Si faltan, la pieza queda `bloqueado: faltan clips` y va a "Necesito de vos".
-- **Entrega:** carpeta de la pieza con `guion.md`, `prompts.md` y `caption.txt` (máximo 5 hashtags).
+- **Hace:** guion de 25 a 40 s, texto del primer segundo y prompts por clip con `LIDER\PLANTILLA-PROMPTS-FLOW.md` (bloque fijo sin cambios; la voz sale de Flow). Siempre avatar; en el diálogo no se nombra barrio ni zona. Fondo navideño hasta el 06/01. Carruseles: 5 slides, con fotos reales o antes y después.
+- **Límite real:** los clips del avatar los genera Jesus en Flow con los prompts, y los créditos son limitados: anotar los clips usados en `LIDER\kpis.md`. Si faltan, la pieza queda `bloqueado: faltan clips` y va a "Necesito de vos".
+- **Entrega:** carpeta de la pieza con `BRIEF.md`, `prompts_gemini_<tema>.md` y `caption.txt` (máximo 5 hashtags).
 
 ## 4. Editor
 - **Cuándo:** apenas están los clips.
 - **Hace:** con la skill reel-completo: corta silencios, subtítulos de 3 a 5 palabras por línea, síntoma en pantalla en el primer segundo, placa final con WhatsApp y palabra clave, y portada.
-- **Control técnico:** 1080×1920, 30 fps, MP4, audio presente, 25 a 45 s.
+- **Control técnico:** 1080×1920, 30 fps, MP4, audio presente, 25 a 46 s.
 - **Entrega:** un archivo con `final` en el nombre. Si hay versiones, queda una sola `final`.
 
 ## 5. Aprobación
 - **Cuándo:** antes de cualquier publicación. No crea ni edita: revisa.
 - **Control:** objetivo y palabra clave claros; gancho legible en 1 s; datos con fuente vigente; tema no repetido; formato correcto; etiqueta de IA si hay avatar; permiso del cliente si se ve un trabajo real; prueba de 100-usuarios (es una simulación, no un dato real).
 - **Resultado:** `CORREGIR` con la lista exacta, o `REVISADO`.
-- **Después:** muestra a Jesus la pieza, el texto, el día y la hora, y espera. Solo un "sí" escrito por Jesus en el chat pasa la pieza a `listo para publicar`. El silencio no es un sí, y un sí vale solo para las piezas mostradas.
+- **Después:** muestra a Jesus la pieza, el texto, el día y la hora, y espera (estado `revisión`). Solo un "sí" escrito por Jesus en el chat pasa la pieza a `listo para publicar`. El silencio no es un sí, y un sí vale solo para las piezas mostradas.
 
 ## 6. Publicador
 - **Cuándo:** solo con piezas `listo para publicar`.

@@ -10,3 +10,5 @@ desde Descargas y la carpeta de Claude, usando el Chrome del usuario.
 
 Corre todos los días a las 7:46 en la compu del usuario, o a pedido: "Gerente Admin, ¿qué toca hoy?".
 - `memoria/inventario.md` — piezas y estado de publicación
+- `skills/equipo-hefesto/SKILL.md` — los seis empleados de Hefesto (piloto)
+- `memoria/competidores-hefesto.md` — cuentas que mira el empleado Competencia

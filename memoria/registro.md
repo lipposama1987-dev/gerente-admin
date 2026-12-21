@@ -6,3 +6,4 @@
 | 2026-12-18 21:05 | Reel Trucos parte 2 (`Reel Trucos parte 2/`) | Hefesto | Instagram (Metricool 475301920) | @hefesto.tecno | https://www.instagram.com/reel/DhHAB1kqSkS/ | sin dato | sin dato |
 
 Notas 21/12/2026: ambos verificados en Metricool el 21/12. Trucos parte 2 salió con 9 hashtags y sin la línea de IA (caption_v2 sin usar). Alcance, guardados y compartidos a 48 h: sin dato (pendiente).
+21/12/2026: carrusel REGALO (`carrusel-regalar-compu-vieja/`) programado en Metricool (post 478685631) para el 23/12 11:00, con el sí de Jesus del 21/12. Imágenes subidas a su Google Drive (hefesto_regalo_01–05.png, compartidas con enlace) para que Metricool las tome. Falta el enlace después de publicar.

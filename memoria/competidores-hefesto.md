@@ -11,3 +11,5 @@ El 20/12/2026 la búsqueda en Instagram encontró 4 cuentas activas en CABA (no 
 | [@jobscomputers](https://www.instagram.com/jobscomputers/) | Almagro | Reparación y optimización de PC | 1.087 | 15/12/2026 | propuesta |
 | [@megacryptoarg](https://www.instagram.com/megacryptoarg/) | Caballito | Notebooks, consolas y joysticks | 3.105 | 19/12/2026 | propuesta |
 | [@suipacha607informatica](https://www.instagram.com/suipacha607informatica/) | CABA, a domicilio | Formateo, upgrade, mantenimiento PC y notebook | 398 | 18/12/2026 | propuesta |
+
+21/12/2026: no existe `E:\Claude\Hefesto\equipo\2-competencia\` en la PC. La corrida del 20/12 dejó las cuentas acá pero no el informe semanal.

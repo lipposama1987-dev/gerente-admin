@@ -13,3 +13,4 @@ El 20/12/2026 la búsqueda en Instagram encontró 4 cuentas activas en CABA (no 
 | [@suipacha607informatica](https://www.instagram.com/suipacha607informatica/) | CABA, a domicilio | Formateo, upgrade, mantenimiento PC y notebook | 398 | 18/12/2026 | propuesta |
 
 21/12/2026: no existe `E:\Claude\Hefesto\equipo\2-competencia\` en la PC. La corrida del 20/12 dejó las cuentas acá pero no el informe semanal.
+22/12/2026: sigue sin existir `equipo\2-competencia\`; no hay informe de la corrida del domingo 20/12.

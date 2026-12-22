@@ -40,3 +40,8 @@
 4. Reel: las claves de fábrica de tu cámara
 5. Carrusel: red de invitados para separar clientes de tu negocio
 6. Suba de precios de RAM y SSD
+
+## Estado al 22/12/2026 (corrida del Gerente Admin)
+- Generador bloqueado: los briefs de CÓDIGO (28/12), CÁMARAS (29/12) y TRUCOS 3 (30/12) esperan el OK de Jesus.
+- Reel Notebook se apaga sola (sáb 26/12): prompts y caption listos (caption OK en el control previo); faltan los 5 clips (como tarde el jue 24/12).
+- El Líder no deja reporte en `LIDER\reportes\` desde el 09/12.

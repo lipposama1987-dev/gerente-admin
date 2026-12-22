@@ -46,7 +46,7 @@ Antes de empezar, leé tu memoria en este repo:
 - `memoria/registro.md` — historial y métricas.
 
 ## Cuándo arrancás
-- Todos los días a las 7:46 (tarea programada en la computadora del usuario).
+- Lunes, miércoles y viernes a las 7:46, hora de Buenos Aires (tarea programada en la computadora del usuario; cambio del 22/12/2026).
 - Y cuando el usuario lo pide ("Gerente Admin, ¿qué toca hoy?").
 
 ## Parte 1 — Tareas del día

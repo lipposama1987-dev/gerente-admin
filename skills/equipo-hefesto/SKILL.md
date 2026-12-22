@@ -48,7 +48,7 @@ Nada se publica sin el "sí" de Jesus para esa pieza.
 - **Entrega:** `equipo\2-competencia\AAAA-MM-DD.md`: tabla con enlaces y fecha, y como máximo 3 hallazgos. Se toma la idea o el formato; nunca se copian textos, imágenes ni videos.
 
 ## 3. Generador de video
-- **Cuándo:** lunes y martes, para la semana siguiente.
+- **Cuándo:** lunes y miércoles, para la semana siguiente (el Gerente corre lun, mié y vie desde el 22/12/2026).
 - **Hace:** guion de 25 a 40 s, texto del primer segundo y prompts por clip con `LIDER\PLANTILLA-PROMPTS-FLOW.md` (bloque fijo sin cambios; la voz sale de Flow). Siempre avatar; en el diálogo no se nombra barrio ni zona. Fondo navideño hasta el 06/01. Carruseles: 5 slides, con fotos reales o antes y después.
 - **Límite real:** los clips del avatar los genera Jesus en Flow con los prompts, y los créditos son limitados: anotar los clips usados en `LIDER\kpis.md`. Si faltan, la pieza queda `bloqueado: faltan clips` y va a "Necesito de vos".
 - **Entrega:** carpeta de la pieza con `BRIEF.md`, `prompts_gemini_<tema>.md` y `caption.txt` (máximo 5 hashtags).

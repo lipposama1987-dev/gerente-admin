@@ -14,3 +14,8 @@ Publicación: sábado 26/12/2026 11:00 · Objetivo: confianza · Palabra: VISITA
 - Edición: corte seco en la nube, soplido, tos y "ding" en el brillo. La hace el Editor apenas lleguen los clips (o en este chat si Jesus avisa).
 - Desde el 22/12 el Gerente Admin corre lunes, miércoles y viernes 7:46: si los clips llegan el jueves, se editan el viernes 25/12.
 - Siguiente: revisión de Aprobación → sí de Jesus → programar en Metricool.
+
+## 23/12/2026 · Corrida del Gerente Admin
+- Video final ya editado el 22/12: `reel_notebook_se_apaga_final.mp4` (1080×1920, 30 fps, audio, 38,4 s) + portada con anteojos sucios.
+- Programado en Metricool post 481331565 (sáb 26/12 11:00, Reel, etiqueta IA, caption = caption.txt, sin ubicación). No consta el sí de Jesus en TAREAS.md.
+- Aprobación: REVISADO, 100-usuarios 18/20 (simulación): pasan 3 s 25–40 de 100, VISITA 0–1.

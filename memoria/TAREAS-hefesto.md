@@ -45,3 +45,10 @@
 - Generador bloqueado: los briefs de CÓDIGO (28/12), CÁMARAS (29/12) y TRUCOS 3 (30/12) esperan el OK de Jesus.
 - Reel Notebook se apaga sola (sáb 26/12): prompts y caption listos (caption OK en el control previo); faltan los 5 clips (como tarde el jue 24/12).
 - El Líder no deja reporte en `LIDER\reportes\` desde el 09/12.
+
+## Estado al 23/12/2026 (corrida del Gerente Admin)
+- Metricool (brand 8215496) tiene 5 programadas: REGALO 23/12 11:00 (478685631), WIFI 24/12 11:00 (481960516), NUEVA 25/12 18:00 (481960556), Reel Notebook 26/12 11:00 (481331565), CÁMARAS 29/12 18:00 (481332410).
+- WIFI y NUEVA: OK de Jesus 23/12 según TAREAS.md. Notebook y CÁMARAS: programados el 22/12 18:54–18:55 sin sí registrado en TAREAS.md; preguntado a Jesus.
+- Reel Notebook editado el 22/12 (38,4 s); Aprobación REVISADO 18/20. Ya no faltan clips.
+- CORREGIR: CÁMARAS (6 hashtags, sin ubicación); Trucos 3 (7 hashtags, repite calor/cama del Notebook). Sin ubicación Caballito: las 4 piezas desde el 24/12.
+- CÓDIGO (28/12) sigue sin OK: el lunes 28/12 puede quedar vacío.

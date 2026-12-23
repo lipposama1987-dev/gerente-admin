@@ -52,3 +52,4 @@
 - Reel Notebook editado el 22/12 (38,4 s); Aprobación REVISADO 18/20. Ya no faltan clips.
 - CORREGIR: CÁMARAS (6 hashtags, sin ubicación); Trucos 3 (7 hashtags, repite calor/cama del Notebook). Sin ubicación Caballito: las 4 piezas desde el 24/12.
 - CÓDIGO (28/12) sigue sin OK: el lunes 28/12 puede quedar vacío.
+- 23/12/2026 (respuesta de Jesus en el chat, "1. Ok"): sí al Reel Notebook (26/12) y al carrusel CÁMARAS (29/12) → `listo para publicar`, ya programados. Pendiente su decisión sobre sacar #hefesto de CÁMARAS (6 hashtags).

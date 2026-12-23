@@ -47,9 +47,10 @@
 - El Líder no deja reporte en `LIDER\reportes\` desde el 09/12.
 
 ## Estado al 23/12/2026 (corrida del Gerente Admin)
-- Metricool (brand 8215496) tiene 5 programadas: REGALO 23/12 11:00 (478685631), WIFI 24/12 11:00 (481960516), NUEVA 25/12 18:00 (481960556), Reel Notebook 26/12 11:00 (481331565), CÁMARAS 29/12 18:00 (481332410).
+- Metricool (brand 8215496) tiene 5 programadas: REGALO 23/12 11:00 (478685631), WIFI 24/12 11:00 (481960516), NUEVA 25/12 18:00 (481960556), Reel Notebook 26/12 11:00 (481331565), CÁMARAS 29/12 18:00 (481332410, desde el 23/12 post 482217856).
 - WIFI y NUEVA: OK de Jesus 23/12 según TAREAS.md. Notebook y CÁMARAS: programados el 22/12 18:54–18:55 sin sí registrado en TAREAS.md; preguntado a Jesus.
 - Reel Notebook editado el 22/12 (38,4 s); Aprobación REVISADO 18/20. Ya no faltan clips.
 - CORREGIR: CÁMARAS (6 hashtags, sin ubicación); Trucos 3 (7 hashtags, repite calor/cama del Notebook). Sin ubicación Caballito: las 4 piezas desde el 24/12.
 - CÓDIGO (28/12) sigue sin OK: el lunes 28/12 puede quedar vacío.
 - 23/12/2026 (respuesta de Jesus en el chat, "1. Ok"): sí al Reel Notebook (26/12) y al carrusel CÁMARAS (29/12) → `listo para publicar`, ya programados. Pendiente su decisión sobre sacar #hefesto de CÁMARAS (6 hashtags).
+- 23/12/2026 (Jesus en el chat): "SI" → sacado #hefesto del caption de CÁMARAS en Metricool (post nuevo 482217856, mar 29/12 18:00, 5 hashtags). "OK" al brief CÓDIGO → prompts (5 clips) y caption hechos en `Reel codigo de WhatsApp/`; faltan sus clips, como tarde dom 27/12. Consultas por WhatsApp: 0 en la semana 21–27/12.

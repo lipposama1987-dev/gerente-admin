@@ -54,3 +54,10 @@
 - CÓDIGO (28/12) sigue sin OK: el lunes 28/12 puede quedar vacío.
 - 23/12/2026 (respuesta de Jesus en el chat, "1. Ok"): sí al Reel Notebook (26/12) y al carrusel CÁMARAS (29/12) → `listo para publicar`, ya programados. Pendiente su decisión sobre sacar #hefesto de CÁMARAS (6 hashtags).
 - 23/12/2026 (Jesus en el chat): "SI" → sacado #hefesto del caption de CÁMARAS en Metricool (post nuevo 482217856, mar 29/12 18:00, 5 hashtags). "OK" al brief CÓDIGO → prompts (5 clips) y caption hechos en `Reel codigo de WhatsApp/`; faltan sus clips, como tarde dom 27/12. Consultas por WhatsApp: 0 en la semana 21–27/12.
+
+## Estado al 25/12/2026 (corrida del Gerente Admin, sin Jesus presente)
+- Metricool: REGALO publicado 23/12 (https://www.instagram.com/p/DhSzX6jDR0O/), WIFI publicado 24/12 (https://www.instagram.com/p/DhVYQ8JDhqJ/). Pendientes: NUEVA 25/12 18:00, Notebook 26/12 11:00, CÁMARAS 29/12 18:00. Nada programado para lun 28/12 ni mié 30/12.
+- CARTEL (lun 28/12): 0 clips; vencen dom 27/12. CORREGIR caption: línea de IA es instrucción interna.
+- Trucos 3 (mié 30/12): 0 clips; caption sigue con 7 hashtags y repite calor/cama.
+- Nuevo `Reel Trucos parte 4/` (GRABA, propuesto 06/01): texto OK, fuera de TAREAS.md, falta OK de Jesus.
+- Archivos en la PC: TAREAS.md (REGALO y WIFI marcados publicados), equipo\5-aprobacion\2026-12-25.md, equipo\reportes\2026-12-25.md.
